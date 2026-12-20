@@ -11,7 +11,7 @@ permissions:
 engine:
   id: copilot
   copilot-sdk: true
-model: gpt-5.6-luna
+model: claude-haiku-4.5
 network:
   allowed:
     - github.blog
