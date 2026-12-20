@@ -15,6 +15,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   edit:
   web-fetch:
@@ -37,7 +38,8 @@ Refresh the GitHub information page with a concise, practical summary of recent 
 1. Read `notes/mona-notes.md` and follow Mona's editorial guidance.
 2. Fetch `https://github.blog/latest/` with the web-fetch tool.
 3. Fetch `https://github.blog/changelog/` with the web-fetch tool.
-4. Read `site/content/github-info.md` before editing it.
+4. Fetch `https://awesome-copilot.github.com/workflows/` with the web-fetch tool.
+5. Read `site/content/github-info.md` before editing it.
 
 ## Update rules
 
