@@ -11,7 +11,7 @@ permissions:
 engine:
   id: copilot
   copilot-sdk: true
-model: gpt-5-mini
+model: gpt-4.1
 network:
   allowed:
     - github.blog
